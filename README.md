@@ -20,9 +20,3 @@
 `./fastq-dump --stdout -X 2 SRR390728`
 
 * this should put out a result of "Read 2 spots for SRR390728 Written 2 spots for SRR390728" followed by reads and read info
-
-
-## Alternative way: 
-* Download SRA toolkit for MacOS arm64 binary from github
-
-`curl --output sratoolkit.tar.gz https://ftp-trace.ncbi.nlm.nih.gov/sra/sdk/current/sratoolkit.current-mac64.tar.gz`
