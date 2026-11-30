@@ -47,3 +47,7 @@ which prefetch`
 * download SRA files:
 
 `prefetch --option-file SRR_Acc_List.txt`
+
+* convert them to paired-end fastq files:
+
+`cat SRR_Acc_List.txt | xargs -n 1 fasterq-dump --split-files`
