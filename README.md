@@ -20,3 +20,11 @@
 `./fastq-dump --stdout -X 2 SRR390728`
 
 * this should put out a result of "Read 2 spots for SRR390728 Written 2 spots for SRR390728" followed by reads and read info
+
+
+## need to download for Linux when using HPC: 
+* run this in the hpc:
+  
+`URL="https""://ftp-trace.ncbi.nlm.nih.gov/sra/sdk/current/sratoolkit.current-alma_linux64.tar.gz"
+wget -O sratoolkit-linux64.tar.gz "$URL"
+tar -xzf sratoolkit-linux64.tar.gz`
