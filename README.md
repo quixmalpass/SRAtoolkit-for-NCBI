@@ -1,5 +1,5 @@
 # SRAtoolkit-for-NCBI
-## Download and installation:
+## Download and installation of SRAtoolkit for MacOS (using computer terminal on Mac):
 
 * Download SRA toolkit for MacOS arm64 binary from github
 
@@ -21,7 +21,7 @@
 
 * this should put out a result of "Read 2 spots for SRR390728 Written 2 spots for SRR390728" followed by reads and read info
 
-## need to download for Linux when using HPC: 
+## Download and installation of SRAtoolkit for Linux (when using HPC): 
 * run this in the hpc:
 
 `URL="https""://ftp-trace.ncbi.nlm.nih.gov/sra/sdk/current/sratoolkit.current-alma_linux64.tar.gz"
